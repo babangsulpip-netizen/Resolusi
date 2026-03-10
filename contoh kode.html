@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+      :root {
+        --primary-color: #004c40;
+        --bg-light: #f5f8f8;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-light);
+        color: #334155;
+      }
+      .text-primary-custom {
+        color: var(--primary-color) !important;
+      }
+      .bg-primary-custom {
+        background-color: var(--primary-color) !important;
+      }
+      .btn-primary-custom {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        color: white;
+        padding: 0.75rem 1.5rem;
+        font-weight: 700;
+        border-radius: 0.75rem;
+      }
+      .btn-primary-custom:hover {
+        background-color: #003a31;
+        color: white;
+      }
+      .btn-outline-primary-custom {
+        border: 2px solid var(--primary-color);
+        color: var(--primary-color);
+        padding: 0.75rem 1.5rem;
+        font-weight: 700;
+        border-radius: 0.75rem;
+      }
+      .btn-outline-primary-custom:hover {
+        background-color: rgba(0, 76, 64, 0.1);
+        color: var(--primary-color);
+      }
+      .card-custom {
+        border: 1px solid rgba(0, 76, 64, 0.1);
+        border-radius: 1.5rem;
+        transition: all 0.3s ease;
+      }
+      .navbar {
+        background-color: rgba(245, 248, 248, 0.8) !important;
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(0, 76, 64, 0.1);
+      }
+      .step-line {
+        position: absolute;
+        top: 2rem;
+        left: 50%;
+        width: 100%;
+        border-top: 1px dashed rgba(0, 76, 64, 0.3);
+        z-index: -1;
+      }
+    </style>
+<title>Layanan Terapi Saraf - Jayata Clinic</title>
+</head>
+<body>
+<!-- Top Navigation Bar -->
+<nav class="navbar navbar-expand-md sticky-top py-3">
+<div class="container">
+<a class="navbar-brand d-flex align-items-center gap-2" href="#">
+<div class="text-primary-custom">
+<svg class="bi" fill="currentColor" height="32" viewbox="0 0 48 48" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z"></path>
+</svg>
+</div>
+<span class="fw-bold fs-4 text-primary-custom">Jayata Clinic</span>
+</a>
+<button aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+<ul class="navbar-nav mx-auto gap-lg-3">
+<li class="nav-item"><a class="nav-link fw-medium" href="#">Layanan</a></li>
+<li class="nav-item"><a class="nav-link fw-medium" href="#">Tentang Kami</a></li>
+<li class="nav-item"><a class="nav-link fw-medium" href="#">Testimoni</a></li>
+<li class="nav-item"><a class="nav-link fw-medium" href="#">Kontak</a></li>
+</ul>
+<div>
+<button class="btn btn-primary-custom px-4 rounded-pill btn-sm">Daftar Antrian</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="py-5 py-lg-10">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6 mb-5 mb-lg-0">
+<h1 class="display-4 fw-black text-dark mb-4">
+                        Terapi Saraf Profesional untuk Kualitas Hidup Lebih Baik
+                    </h1>
+<p class="lead text-muted mb-5">
+                        Pulihkan kesehatan saraf Anda dengan metode terapi yang aman, terpercaya, dan ditangani oleh tenaga ahli bersertifikat di Jayata Clinic.
+                    </p>
+<div class="d-flex flex-column flex-sm-row gap-3">
+<button class="btn btn-primary-custom btn-lg d-flex align-items-center justify-content-center gap-2">
+<span class="material-symbols-outlined">calendar_month</span>
+                            Konsultasi Sekarang
+                        </button>
+<button class="btn btn-outline-primary-custom btn-lg">
+                            Pelajari Layanan
+                        </button>
+</div>
+</div>
+<div class="col-lg-6 position-relative">
+<div class="ratio ratio-1x1 rounded-5 overflow-hidden shadow-lg bg-light">
+<img alt="Therapy session" class="object-fit-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKShxuRWlQG-1MgmMU6_UvHesPM6_vFCT6k3dF8xphD2ksWu8RCMcBEFN_k7BIr9iYrUWVmPdf-lZHeGrYH5OXpagj2uwMc4tzrBItzpqA8zLPCxo0t2QzhP7OsEqHmv0RwhjVIn-DjJk0Hw4BGiPGmzY6x5ym43HnbBgpKe9IrC8X1lzzfyXNvy6yazlLjivPERl1nRcJiro2221DbZzQ0bpNke9fpUWcsxXrybid1AiCJtM6DBijGpHYLpoxa-dyfYn2dLzUEeWY"/>
+</div>
+<div class="position-absolute bottom-0 start-0 mb-n4 ms-n4 d-none d-md-block">
+<div class="bg-white p-4 rounded-4 shadow-sm d-flex align-items-center gap-3">
+<div class="bg-light p-3 rounded-circle text-primary-custom">
+<span class="material-symbols-outlined fs-2">verified_user</span>
+</div>
+<div>
+<small class="text-muted d-block">Tenaga Medis</small>
+<span class="fw-bold">100% Tersertifikasi</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- What is Nerve Therapy Section -->
+<section class="py-5 bg-white">
+<div class="container">
+<div class="max-w-700 mx-auto text-center mb-5">
+<span class="text-primary-custom fw-bold text-uppercase small tracking-wider mb-2 d-block">Tentang Layanan</span>
+<h2 class="fw-bold mb-4">Apa itu Terapi Saraf?</h2>
+<p class="text-muted lead">
+                    Terapi Saraf di Jayata Clinic adalah prosedur non-invasif yang dirancang untuk merangsang sistem saraf, mengurangi rasa sakit, dan meningkatkan fungsi motorik melalui teknik stimulasi khusus.
+                </p>
+</div>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="p-4 bg-light rounded-4 text-center border-0 h-100">
+<span class="material-symbols-outlined text-primary-custom fs-1 mb-3">psychology</span>
+<h5 class="fw-bold">Stimulasi Otak</h5>
+<p class="small text-muted">Meningkatkan koordinasi kognitif dan respon motorik.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="p-4 bg-light rounded-4 text-center border-0 h-100">
+<span class="material-symbols-outlined text-primary-custom fs-1 mb-3">healing</span>
+<h5 class="fw-bold">Manajemen Nyeri</h5>
+<p class="small text-muted">Mengurangi rasa nyeri kronis akibat gangguan saraf.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="p-4 bg-light rounded-4 text-center border-0 h-100">
+<span class="material-symbols-outlined text-primary-custom fs-1 mb-3">bolt</span>
+<h5 class="fw-bold">Respon Cepat</h5>
+<p class="small text-muted">Memicu sistem saraf untuk bereaksi lebih efektif terhadap rangsangan.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-5">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-6">
+<h2 class="fw-bold mb-5">Manfaat Terapi Saraf</h2>
+<div class="d-flex gap-4 mb-4">
+<div class="flex-shrink-0">
+<div class="bg-primary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+<span class="material-symbols-outlined text-white fs-6">check</span>
+</div>
+</div>
+<div>
+<h5 class="fw-bold mb-1">Meredakan Nyeri Kronis</h5>
+<p class="text-muted mb-0">Sangat efektif untuk penderita saraf terjepit (HNP) dan migrain menahun.</p>
+</div>
+</div>
+<div class="d-flex gap-4 mb-4">
+<div class="flex-shrink-0">
+<div class="bg-primary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+<span class="material-symbols-outlined text-white fs-6">check</span>
+</div>
+</div>
+<div>
+<h5 class="fw-bold mb-1">Meningkatkan Mobilitas</h5>
+<p class="text-muted mb-0">Membantu pasien stroke atau cedera saraf untuk bergerak lebih leluasa.</p>
+</div>
+</div>
+<div class="d-flex gap-4">
+<div class="flex-shrink-0">
+<div class="bg-primary-custom rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+<span class="material-symbols-outlined text-white fs-6">check</span>
+</div>
+</div>
+<div>
+<h5 class="fw-bold mb-1">Mengurangi Ketergantungan Obat</h5>
+<p class="text-muted mb-0">Alternatif terapi fisik alami untuk meminimalisir konsumsi pereda nyeri kimiawi.</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="rounded-5 overflow-hidden bg-light" style="height: 400px;">
+<img alt="Happy patient" class="w-100 h-100 object-fit-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1CaBnObH-7dpOlUqBkYdVBaG9QWsG2BDofDIXsSClY9TTNdzIW-aCj70wsCdhdtLLhPmxvQ_YBesMa00IJ_4CuQL2SikBEPDpkZ0Xy5bfXjwiZ6dyRmRvRT227_mxK2KoIQua9LSaUjUA5vERAZUoJMiSrfIaTTztRdETd8FQg04E9v2sQFxpU079-6wYsgI1cwStJ5NFdISQ-GLGceusJVNOcqWYd1PVEjjgc2Q7yspSHj1JmiWsfY5sVEzBbc_b5uHk3TzK9xU6"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step-by-Step Process -->
+<section class="py-5" style="background-color: rgba(0, 76, 64, 0.05);">
+<div class="container text-center">
+<h2 class="fw-bold mb-2">Prosedur Perawatan</h2>
+<p class="text-muted mb-5">Langkah mudah menuju pemulihan kesehatan saraf Anda</p>
+<div class="row g-4">
+<div class="col-md-3 position-relative">
+<div class="bg-white rounded-4 p-4 shadow-sm border h-100">
+<div class="bg-light text-primary-custom rounded-4 d-inline-flex p-3 mb-4">
+<span class="material-symbols-outlined fs-2">stethoscope</span>
+</div>
+<h5 class="fw-bold">1. Konsultasi</h5>
+<p class="small text-muted mb-0">Pemeriksaan awal oleh dokter spesialis saraf.</p>
+</div>
+<div class="step-line d-none d-md-block"></div>
+</div>
+<div class="col-md-3 position-relative">
+<div class="bg-white rounded-4 p-4 shadow-sm border h-100">
+<div class="bg-light text-primary-custom rounded-4 d-inline-flex p-3 mb-4">
+<span class="material-symbols-outlined fs-2">analytics</span>
+</div>
+<h5 class="fw-bold">2. Diagnosis</h5>
+<p class="small text-muted mb-0">Penentuan titik saraf yang bermasalah dan metode terapi.</p>
+</div>
+<div class="step-line d-none d-md-block"></div>
+</div>
+<div class="col-md-3 position-relative">
+<div class="bg-white rounded-4 p-4 shadow-sm border h-100">
+<div class="bg-light text-primary-custom rounded-4 d-inline-flex p-3 mb-4">
+<span class="material-symbols-outlined fs-2">medical_services</span>
+</div>
+<h5 class="fw-bold">3. Sesi Terapi</h5>
+<p class="small text-muted mb-0">Tindakan terapi fisik dengan alat medis canggih.</p>
+</div>
+<div class="step-line d-none d-md-block"></div>
+</div>
+<div class="col-md-3">
+<div class="bg-primary-custom text-white rounded-4 p-4 shadow-sm h-100">
+<div class="bg-white text-primary-custom rounded-4 d-inline-flex p-3 mb-4">
+<span class="material-symbols-outlined fs-2">emoji_emotions</span>
+</div>
+<h5 class="fw-bold">4. Pemulihan</h5>
+<p class="small text-white-50 mb-0">Evaluasi berkala dan saran pola hidup sehat.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-5">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-8">
+<div class="card border-0 shadow-lg rounded-5 overflow-hidden">
+<div class="bg-primary-custom p-4 text-center text-white">
+<h3 class="text-uppercase fw-bold mb-0 tracking-widest">Paket Layanan</h3>
+</div>
+<div class="card-body p-4 p-md-5">
+<div class="list-group list-group-flush">
+<div class="list-group-item border-bottom py-4 d-flex justify-content-between align-items-center bg-transparent px-0">
+<div>
+<h5 class="fw-bold mb-1">Sesi Tunggal (Basic)</h5>
+<small class="text-muted">Durasi: 45 Menit</small>
+</div>
+<h4 class="fw-black text-primary-custom mb-0">Rp 350.000</h4>
+</div>
+<div class="list-group-item border-bottom py-4 d-flex justify-content-between align-items-center bg-transparent px-0">
+<div>
+<h5 class="fw-bold mb-1">Paket Intensif (5 Sesi)</h5>
+<small class="text-muted">Durasi: 60 Menit/Sesi</small>
+</div>
+<div class="text-end">
+<h4 class="fw-black text-primary-custom mb-1">Rp 1.500.000</h4>
+<span class="badge bg-success-subtle text-success rounded-pill">Hemat Rp 250k</span>
+</div>
+</div>
+<div class="list-group-item border-0 py-4 d-flex justify-content-between align-items-center bg-transparent px-0">
+<div>
+<h5 class="fw-bold mb-1">Layanan Home Care</h5>
+<small class="text-muted">Area Jakarta &amp; Tangerang</small>
+</div>
+<h4 class="fw-black text-primary-custom mb-0">Mulai Rp 500k</h4>
+</div>
+</div>
+<div class="mt-4 p-3 rounded-3 bg-light text-center">
+<small class="text-muted fst-italic">*Harga di atas sudah termasuk biaya pendaftaran dan alat steril sekali pakai.</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-5">
+<div class="container">
+<div class="bg-primary-custom rounded-5 p-5 text-center text-white position-relative overflow-hidden">
+<div class="position-relative z-1">
+<h2 class="display-5 fw-black mb-4">Siap Untuk Hidup Bebas Nyeri?</h2>
+<p class="d-inline-block bg-white bg-opacity-10 border border-white border-opacity-25 py-2 px-4 rounded-3 mb-5">
+                        Slot konsultasi minggu ini tersisa 5 pasien lagi.
+                    </p>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+<button class="btn btn-light btn-lg fw-bold px-5 text-primary-custom rounded-4">Pesan Jadwal Sekarang</button>
+<button class="btn btn-outline-light btn-lg fw-bold px-5 rounded-4">Hubungi WhatsApp</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-dark text-white-50 py-5">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-6">
+<div class="d-flex align-items-center gap-2 mb-4 text-white">
+<span class="material-symbols-outlined">health_and_safety</span>
+<span class="h4 fw-bold mb-0">Jayata Clinic</span>
+</div>
+<p class="mb-0" style="max-width: 400px;">Klinik spesialis terapi saraf dan rehabilitasi medik dengan pendekatan personal dan teknologi terkini untuk membantu Anda pulih lebih cepat.</p>
+</div>
+<div class="col-md-3">
+<h6 class="text-white fw-bold mb-4">Jam Operasional</h6>
+<ul class="list-unstyled small">
+<li class="mb-2">Senin - Jumat: 08.00 - 20.00</li>
+<li class="mb-2">Sabtu: 08.00 - 17.00</li>
+<li>Minggu: Dengan Perjanjian</li>
+</ul>
+</div>
+<div class="col-md-3">
+<h6 class="text-white fw-bold mb-4">Lokasi</h6>
+<p class="small mb-4">Jl. Kesehatan No. 123, Blok A2, Jakarta Selatan, 12340</p>
+<div class="d-flex gap-3">
+<a class="text-white-50 hover-text-primary" href="#"><span class="material-symbols-outlined">share_location</span></a>
+<a class="text-white-50 hover-text-primary" href="#"><span class="material-symbols-outlined">call</span></a>
+<a class="text-white-50 hover-text-primary" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</div>
+<hr class="my-5 opacity-25"/>
+<div class="text-center small">
+                © 2024 Jayata Clinic. Hak Cipta Dilindungi Undang-Undang.
+            </div>
+</div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
